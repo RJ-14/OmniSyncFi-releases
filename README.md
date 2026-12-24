@@ -35,4 +35,8 @@ The [Microsoft Store](https://apps.microsoft.com/detail/9MVMQXHWKQVZ) has an old
 
 Free for 14 days, with no account and no card. After that a personal license is €19, paid once.
 
+## License
+
+OmniSyncFi is commercial software, not open source. See [LICENSE](LICENSE) and the [terms](https://omnisyncfi.nl/terms).
+
 Questions or a bug? Open an [issue](https://github.com/RJ-14/OmniSyncFi-releases/issues) or write to support@omnisyncfi.nl.
